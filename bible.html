@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holy Bible Collection | Deber Bitanya Digital Library</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .bible-page{width:min(1120px,calc(100% - 32px));margin:32px auto 50px}
+    .bible-hero,.bible-info{background:rgba(0,0,0,.84);border:1px solid #c9a44c;border-radius:16px;padding:28px;margin-bottom:24px;color:#fff}
+    .bible-hero{text-align:center}
+    .bible-hero h2{color:#f5d76e;font-size:34px;margin:10px 0}
+    .bible-hero p,.bible-info p{line-height:1.75}
+    .bible-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .language-card{background:#fff;color:#222;border-radius:14px;padding:22px;box-shadow:0 5px 18px #0004;display:flex;flex-direction:column}
+    .language-card .symbol{min-height:115px;display:grid;place-items:center;background:linear-gradient(145deg,#171717,#59451b);border:2px solid #c9a44c;border-radius:10px;color:#f5d76e;font-size:42px;margin-bottom:16px}
+    .language-card h3{color:#795719;margin:4px 0 10px}
+    .language-card p{font-size:14px;line-height:1.65;margin-bottom:12px}
+    .language-card .status{font-size:12px;font-weight:bold;color:#6d5016;background:#f8edc9;border-radius:18px;padding:5px 10px;display:inline-block;align-self:flex-start;margin-bottom:12px}
+    .source-link{display:inline-block;background:#c49b32;color:#111;text-decoration:none;padding:11px 14px;border-radius:7px;font-weight:bold;margin-top:auto}
+    .source-link:hover{background:#f5d76e}
+    .notice{border-left:4px solid #d4af37;background:#ffffff10;padding:15px;margin-top:18px}
+    .bible-info h3{color:#f5d76e;margin-bottom:10px}
+    .bible-info a{color:#f5d76e}
+    .source-list li{margin:10px 0;line-height:1.6}
+    @media(max-width:850px){.bible-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:580px){.bible-grid{grid-template-columns:1fr}.bible-hero,.bible-info{padding:18px}.bible-hero h2{font-size:27px}}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>ደብረ ብጣንያ ዲጂታል ቤተ-መጻሕፍት</h1>
+    <p>Deber Bitanya Digital Library</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="../index.html">Home</a>
+    <a href="bible.html">Holy Bible</a>
+  </nav>
+
+  <main class="bible-page">
+    <section class="bible-hero">
+      <p>DIGITAL SCRIPTURE COLLECTION</p>
+      <h2>መጽሐፍ ቅዱስ</h2>
+      <h3>Holy Bible – Amharic · Ge'ez · English</h3>
+      <p>Choose a language resource below. Each resource is identified by its source and actual coverage.</p>
+    </section>
+
+    <section class="bible-grid">
+      <article class="language-card">
+        <div class="symbol" aria-hidden="true">አ</div>
+        <span class="status">Amharic · New Testament</span>
+        <h3>አማርኛ – Amharic</h3>
+        <p>An Amharic New Testament PDF hosted by eBible.org. The host states that the text is copyrighted by United Bible Societies and is provided with permission from the Bible Society of Ethiopia.</p>
+        <p><strong>Coverage:</strong> New Testament only; not the full 81-book Ethiopian Orthodox canon.</p>
+        <a class="source-link" href="https://ebible.org/pdf/amh/amh_nt.pdf" target="_blank" rel="noopener">Read Amharic PDF</a>
+      </article>
+
+      <article class="language-card">
+        <div class="symbol" aria-hidden="true">ግ</div>
+        <span class="status">Ge'ez · 81-book edition information</span>
+        <h3>ግዕዝ – Ge'ez</h3>
+        <p>Information about the 2022 Ge'ez Holy Bible edition, described as containing 81 books and approved by the Ethiopian Orthodox Tewahedo Church Patriarchate for liturgical and educational use.</p>
+        <p><strong>Availability:</strong> The source describes a printed edition. It does not establish that a free downloadable PDF is authorized.</p>
+        <a class="source-link" href="https://ethiopiangospelmusic.net/src/bible-geez/" target="_blank" rel="noopener">View Ge'ez edition information</a>
+      </article>
+
+      <article class="language-card">
+        <div class="symbol" aria-hidden="true">EN</div>
+        <span class="status">English · Reference resources</span>
+        <h3>English</h3>
+        <p>English reference texts and explanations for books found in the Ethiopian Orthodox canon. Some older translations are public domain, but there is no verified complete, church-authorized public-domain English translation of all 81 books.</p>
+        <p><strong>Coverage:</strong> Partial reference collection. Always check the title, translator, and book list.</p>
+        <a class="source-link" href="https://messagestothemasses.org/library/ethiopian-orthodox-bible.html" target="_blank" rel="noopener">Explore English references</a>
+      </article>
+    </section>
+
+    <section class="bible-info">
+      <h3>Important copyright and authenticity information</h3>
+      <p>Deber Bitanya Digital Library links to the original publishers or hosts instead of copying protected PDFs into this website. Before uploading or redistributing any Bible file, obtain permission from the rights holder and keep the required copyright notice.</p>
+      <p>The Amharic New Testament source requires the full copyright statement for non-commercial reuse. Commercial reuse requires written permission from the Bible Society of Ethiopia.</p>
+      <p>We do not label a partial English collection as a complete 81-book translation, and we do not claim that the linked English resources are official church translations.</p>
+      <div class="notice">
+        <strong>Official canon reference:</strong>
+        <a href="https://www.ethiopianorthodox.org/english/canonical/books.html" target="_blank" rel="noopener">Ethiopian Orthodox Tewahedo Church – Canonical Books</a>.
+        <br><br>
+        <strong>Amharic copyright and format details:</strong>
+        <a href="https://ebible.org/details.php?id=amh" target="_blank" rel="noopener">eBible.org Amharic New Testament details</a>.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Deber Bitanya Digital Library</p>
+    <p>Scripture resources are credited to their respective publishers and rights holders.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,326 @@
+
+/* =====================================
+   DEBER BITANYA DIGITAL LIBRARY
+   PROFESSIONAL GOLD & BLACK DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    color: white;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 10, 20, 0.55),
+            rgba(10, 10, 20, 0.70)
+        ),
+        url("file:///E:/deber%20bitanya%202/IMG_20241106_110238_521.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 35px 15px;
+    background: rgba(15, 15, 20, 0.88);
+    border-bottom: 3px solid #d4af37;
+}
+
+.header h1 {
+    font-size: 38px;
+    color: #f5d76e;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 17px;
+    color: white;
+    margin-bottom: 5px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px;
+    background: rgba(0, 0, 0, 0.90);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: rgba(0, 0, 0, 0.30);
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #f5d76e;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.hero input {
+    width: 90%;
+    max-width: 500px;
+    padding: 15px;
+    border: 2px solid #d4af37;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    width: min(1100px, calc(100% - 40px));
+    margin: 35px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.78);
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 15px;
+}
+
+.section > h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #f5d76e;
+    margin-bottom: 20px;
+}
+
+/* CATEGORY INTRODUCTION */
+
+.category-intro {
+    text-align: center;
+    color: #eeeeee;
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CATEGORY GRID */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* CATEGORY CARDS */
+
+.category {
+    display: block;
+    text-decoration: none;
+    background: rgba(20, 20, 20, 0.92);
+    border: 1px solid #c9a44c;
+    border-radius: 14px;
+    padding: 25px 15px;
+    text-align: center;
+    color: white;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.category:hover {
+    transform: translateY(-7px);
+    background: rgba(75, 55, 25, 0.95);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.category-icon {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.category h3 {
+    color: #f3d27a;
+    font-size: 19px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.category p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.view-category {
+    display: inline-block;
+    margin-top: 15px;
+    color: #f5d76e;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* BOOK COLLECTION */
+
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.book {
+    background: rgba(255, 255, 255, 0.96);
+    color: #222;
+    padding: 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.book-cover {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.book h3 {
+    color: #795719;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.book p {
+    margin-bottom: 18px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #c49b32;
+    color: #111;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f5d76e;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: rgba(0, 0, 0, 0.90);
+    border-top: 3px solid #d4af37;
+    line-height: 2;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .category-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .book-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+    .navbar a {
+        padding: 10px;
+    }
+
+    body {
+        background-attachment: scroll;
+    }
+}
+
+@media (max-width: 480px) {
+    .category-container,
+    .book-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        width: calc(100% - 20px);
+        padding: 15px;
+    }
+}
+
